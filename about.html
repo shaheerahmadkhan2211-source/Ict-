@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story - Honey Crumb Bakery</title>
+  <style>
+/* General */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Trebuchet MS", Arial, sans-serif; background: #fffaf0; color: #3b2315; line-height: 1.6; }
+h1, h2, h3 { color: #8a3b12; line-height: 1.25; }
+
+/* Layout: side menu on the left, content on the right */
+.wrapper { display: flex; min-height: 100vh; }
+aside { width: 220px; background: #5a3019; color: #fff3da; text-align: center; padding: 20px 12px; }
+aside h2 { color: #f0b35a; }
+aside img { width: 80px; }
+aside ul { list-style: none; padding: 0; }
+aside a { display: block; color: #fff3da; text-decoration: none; padding: 8px; border-radius: 20px; }
+aside a:hover, aside a.current { background: #f0b35a; color: #3b2315; }
+.content { flex: 1; display: flex; flex-direction: column; }
+main { flex: 1; padding: 28px; max-width: 900px; }
+footer { padding: 14px; text-align: center; background: #fbe6c2; }
+
+/* Favourite items */
+.item { display: flex; align-items: center; gap: 18px; border-bottom: 2px dashed #e3c394; padding: 12px 0; }
+.item img { width: 180px; border-radius: 12px; }
+
+/* Gallery */
+.photos { display: flex; flex-wrap: wrap; gap: 16px; }
+.photos figure { margin: 0; flex: 1 1 220px; max-width: 280px; text-align: center; }
+.photos img { width: 100%; border-radius: 12px; }
+
+/* Table and forms */
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 9px; text-align: left; border-bottom: 1px solid #e3c394; }
+th { background: #fbe6c2; }
+fieldset { border: 2px solid #e3c394; border-radius: 12px; max-width: 460px; }
+label { display: block; }
+input, textarea { width: 100%; padding: 8px; font: inherit; }
+.btn, button { background: #c0293f; color: white; border: 0; border-radius: 20px; padding: 10px 24px; text-decoration: none; font-size: 16px; }
+
+/* Mobile: menu moves to the top */
+@media (max-width: 700px) {
+  .wrapper { flex-direction: column; }
+  aside { width: 100%; }
+  aside ul { display: flex; flex-wrap: wrap; justify-content: center; }
+  .item { flex-direction: column; text-align: center; }
+}
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Side menu, same on all pages -->
+    <aside>
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAB4CAIAAAC2BqGFAAACfUlEQVR4nO3c0Y3TQBCA4T3EO890QQlcG5RAD0gnXQ/XztESHfAQhKzABeyZ+T27+f/XSLb3y2gdRU4evnz6OKy+d2dfwL0kNJTQUEJDCQ0lNJTQUEJDCQ0lNJTQUEJDCQ0lNJTQUEJDCQ0lNJTQUEJDCQ0lNJTQUEJDCQ0lNJTQUEJDCQ0lNJTQUEJDCQ0lNJTQUEJDCQ0lNJTQUO9PPPfL8yN/0q/fXvmTjjEe4B90noL7ViQ6B92KeBvDTUC3Jd5WzV0LPQXxtjruwk8d0ymPymuugt57xR8+PyWePXK0IusS6GPKWdbxo1VY53+O3nWVfQb5qpfnx9z9Onmig8oRqdyjjey5zpzo/7+ytoN8VeJcp030rvf/x/ent146oJZ7tKuy5rrjl0qzzPuucqAPvO03xvBAuUe7KmWoO070WHGoE6APv+F3NdQnT/REd8VgUejSLzRabSDBlZ6/R0+0gUQ6H/p2rYY6UgvoexjqEHTiBj3FXTGy3hYT/c8W2EAaQa+9gTSCvt3sQ90LeuGh7gU9JrkrHujMR8J2Nfuwt5vo8TeFiEvu0Q7XfaJnH+TfhSa67rmei0iWS9bRIuvtuHVcWmaWL/WFXiyhoaLQZz1AzxdcqRMNlQB9D0MdX6MTDZUDvfZQp6zOiYZKg151qNs9TTpWtE5cUfLWsZJ16yf+xyrW6asouRnObl1x/VWfOua1Lrrywo93M1rXXbO/Bf/V3L8F39aWe51/N9jWinvN/+v4M/+BxvLzSyUooaGEhhIaSmgooaGEhhIaSmgooaGEhhIaSmgooaGEhhIaSmgooaGEhhIaSmgooaGEhhIaSmgooaGEhhIa6idClM2bx7ahtAAAAABJRU5ErkJggg==" alt="Honey Crumb logo">
+      <h2>Honey Crumb</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="current">Our Story</a></li>
+        <li><a href="services.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Visit Us</a></li>
+        <li><a href="register.html">Join</a></li>
+      </ul>
+    </aside>
+    <div class="content">
+      <!-- Page content -->
+      <main>
+        <h1>Our story</h1>
+        <p>Honey Crumb is a sample bakery created for a university project. It began with one idea: simple food, made fresh.</p>
+        <h2>Our mission</h2>
+        <p>To serve tasty baked goods at fair prices in a friendly place.</p>
+        <h2>What we promise</h2>
+        <ol>
+          <li>Baked the same day</li>
+          <li>Good quality ingredients</li>
+          <li>Custom cakes on order</li>
+        </ol>
+      </main>
+      <footer>Honey Crumb Bakery &middot; Student project 2026</footer>
+    </div>
+  </div>
+</body>
+</html>
